@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Base Branch Copy",
+  "version": "1.0.0",
+  "description": "Aggiunge il pulsante di copia anche al branch padre (base) nelle pull request di GitHub.",
+  "permissions": ["clipboardWrite"],
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
