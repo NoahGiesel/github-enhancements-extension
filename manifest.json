@@ -2,12 +2,20 @@
   "manifest_version": 3,
   "name": "GitHub Base Branch Copy",
   "version": "1.0.0",
-  "description": "Aggiunge il pulsante di copia anche al branch padre (base) nelle pull request di GitHub.",
-  "permissions": ["clipboardWrite"],
+  "description": "Adds a copy button next to the base (parent) branch on GitHub pull requests.",
+  "author": "Noah Giesel",
+  "homepage_url": "https://github.com/NoahGiesel/github-enhancements-extension",
+  "permissions": [
+    "clipboardWrite"
+  ],
   "content_scripts": [
     {
-      "matches": ["https://github.com/*"],
-      "js": ["content.js"],
+      "matches": [
+        "https://github.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
   ]

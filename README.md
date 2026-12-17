@@ -78,6 +78,12 @@ If GitHub changes its markup and the button disappears, please report it with a 
 
 ---
 
+## 👤 Author
+
+**Noah Giesel** · [@NoahGiesel](https://github.com/NoahGiesel)
+
+---
+
 <div align="center">
 <sub>Not affiliated with or endorsed by GitHub, Inc.</sub>
 </div>
